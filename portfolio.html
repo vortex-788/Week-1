@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sumit Portfolio</title>
+  <style>
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1623;
+  color: white;
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  background: transparent;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 50px;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+}
+
+.hero-text p {
+  font-size: 20px;
+  margin: 10px 0 20px;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: #f44336;
+  color: white;
+}
+
+.btn.secondary {
+  background: #132030;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+.hero-img img {
+  width: 200px;
+}
+
+/* About */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 60px 50px;
+  transition: 0.5s;
+}
+
+.about-img img {
+  width: 150px;
+}
+
+.about-text {
+  max-width: 500px;
+}
+
+/* Highlight Effect */
+.highlight {
+  box-shadow: 0 0 20px #f44336;
+  border-radius: 12px;
+  transition: box-shadow 0.5s ease-in-out;
+}
+
+/* Skills */
+.skills {
+  padding: 60px 50px;
+}
+
+.skill {
+  margin-bottom: 20px;
+}
+
+.bar {
+  background: #1e2b3a;
+  height: 8px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: #f44336;
+}
+
+/* Projects */
+.projects {
+  padding: 60px 50px;
+}
+
+.project-list {
+  display: flex;
+  gap: 30px;
+}
+
+.project-card {
+  background: #132030;
+  padding: 20px;
+  border-radius: 12px;
+  width: 300px;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.project-card h3 {
+  margin: 10px 0;
+}
+
+/* Contact */
+.contact {
+  text-align: center;
+  padding: 60px 50px;
+}
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <div class="logo">Portfolio</div>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Hi, I'm Raghav</h1>
+      <p>A Passionate Developer</p>
+      <div class="buttons">
+        <a href="#projects" class="btn primary">View My Work</a>
+        <button id="highlightAbout" class="btn secondary">Contact</button>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://cdn-icons-png.flaticon.com/512/924/924915.png" alt="Sumit Avatar">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="about-img">
+      <img src="https://cdn-icons-png.flaticon.com/512/924/924915.png" alt="Sumit">
+    </div>
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>I am a computer science student with a passion for web development and programming. 
+        I enjoy creating visually appealing and user-friendly websites. My interests include web technologies, 
+        UI/UX design, and learning new technologies.</p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills">
+    <h2>Skills</h2>
+    <div class="skill-bars">
+      <div class="skill">
+        <p>Programming Languages</p>
+        <div class="bar"><span style="width: 80%"></span></div>
+      </div>
+      <div class="skill">
+        <p>Web Development</p>
+        <div class="bar"><span style="width: 90%"></span></div>
+      </div>
+      <div class="skill">
+        <p>Frameworks & Libraries</p>
+        <div class="bar"><span style="width: 90%"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-list">
+      <div class="project-card">
+        <img src="https://dummyimage.com/400x250/000/fff&text=Portfolio+Website" alt="Portfolio Website">
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio website to showcase my projects and skills</p>
+        <a href="#" class="btn secondary">View Project</a>
+      </div>
+      <div class="project-card">
+        <img src="https://dummyimage.com/400x250/000/fff&text=To-Do+List+App" alt="To Do App">
+        <h3>To-Do List App</h3>
+        <p>A simple to-do list application built with JavaScript and localstorage</p>
+        <a href="#" class="btn secondary">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>If you’d like to work with me, feel free to reach out!</p>
+    <a href="mailto:sumit@example.com" class="btn primary">Email Me</a>
+  </section>
+
+  <!-- Script -->
+  <script>
+    document.getElementById("highlightAbout").addEventListener("click", function () {
+      const aboutSection = document.getElementById("about");
+      aboutSection.scrollIntoView({ behavior: "smooth", block: "center" });
+      aboutSection.classList.add("highlight");
+
+      setTimeout(() => {
+        aboutSection.classList.remove("highlight");
+      }, 2000); // remove highlight after 2 seconds
+    });
+  </script>
+</body>
+</html>
+
